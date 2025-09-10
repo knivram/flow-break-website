@@ -90,7 +90,7 @@ function Hero() {
           </p>
         </div>
         <div className="relative">
-          <DevicePreview />
+          <ScreenshotPhone />
         </div>
       </div>
     </section>
@@ -193,48 +193,17 @@ function HowItWorks() {
   );
 }
 
-function DevicePreview() {
+function ScreenshotPhone() {
   return (
-    <div className="mx-auto w-full max-w-md">
-      <div className="relative mx-auto aspect-[9/19] w-80 rounded-[42px] border-[10px] border-slate-900 bg-white shadow-elevated">
-        {/* Notch */}
-        <div className="absolute left-1/2 top-0 z-10 h-5 w-36 -translate-x-1/2 -translate-y-1/2 rounded-b-2xl bg-slate-900" />
-        {/* Screen mock */}
-        <div className="absolute inset-0 m-[8px] rounded-[32px] overflow-hidden">
-          <div className="h-full w-full bg-gradient-to-br from-sky-50 to-indigo-50 p-4">
-            <div className="rounded-xl border border-slate-200 bg-white p-4">
-              <div className="flex items-center gap-2 text-sm text-slate-600">
-                <Icon name="clock" className="h-4 w-4" /> Session limit: 5 min
-              </div>
-              <div className="mt-3 h-2 w-full rounded-full bg-slate-100">
-                <div className="h-2 w-2/3 rounded-full bg-blue-500" />
-              </div>
-              <div className="mt-4 grid grid-cols-2 gap-3">
-                <div className="rounded-lg border border-slate-200 p-3">
-                  <div className="text-xs text-slate-500">Cooldown</div>
-                  <div className="mt-1 text-sm font-medium text-slate-800">
-                    15 min
-                  </div>
-                </div>
-                <div className="rounded-lg border border-slate-200 p-3">
-                  <div className="text-xs text-slate-500">Selection</div>
-                  <div className="mt-1 text-sm font-medium text-slate-800">
-                    Apps • Domains
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="mt-3 rounded-xl border border-slate-200 bg-white p-4">
-              <div className="flex items-center gap-2 text-sm text-slate-600">
-                <Icon name="bell" className="h-4 w-4" /> 1-minute reminder
-              </div>
-              <p className="mt-2 text-xs text-slate-500">
-                Sends a local notification before shielding starts.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
+    <div className="mx-auto w-full max-w-sm">
+      <Image
+        src="/screenshot-portrait.png"
+        alt="höruf app screenshot"
+        width={343}
+        height={684}
+        priority
+        className="w-full h-auto"
+      />
     </div>
   );
 }
