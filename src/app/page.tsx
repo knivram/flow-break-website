@@ -161,35 +161,54 @@ function HowItWorks() {
     <section id="how" className="mx-auto max-w-6xl px-6 py-16">
       <div className="rounded-2xl bg-gradient-to-br from-slate-900 to-slate-800 text-white p-8 md:p-10 shadow-elevated">
         <h2 className="text-2xl md:text-3xl font-semibold">How it works</h2>
-        <ol className="mt-6 grid md:grid-cols-3 gap-6 text-slate-100">
-          <li className="rounded-xl bg-white/5 p-5">
-            <p className="text-sm font-semibold">1) Start when you start</p>
-            <p className="mt-1 text-sm/6 text-slate-200">
-              höruf listens for the first time you open a selected app and
-              starts a session window right then.
-            </p>
-          </li>
-          <li className="rounded-xl bg-white/5 p-5">
-            <p className="text-sm font-semibold">2) Track session time</p>
-            <p className="mt-1 text-sm/6 text-slate-200">
-              It counts actual foreground use within that window until your
-              limit is reached.
-            </p>
-          </li>
-          <li className="rounded-xl bg-white/5 p-5">
-            <p className="text-sm font-semibold">3) Enforce a cooldown</p>
-            <p className="mt-1 text-sm/6 text-slate-200">
-              When you hit the limit, selected apps are shielded for your
-              cooldown. A new session can only begin after it ends.
-            </p>
-          </li>
-        </ol>
-        <p className="mt-6 text-sm text-slate-300">
+        <div className="mt-6 grid md:grid-cols-3 gap-6">
+          <StepCard
+            step={1}
+            title="Start when you start"
+            body="höruf detects the first time you open a selected app and begins a session window at that moment."
+          />
+          <StepCard
+            step={2}
+            title="Track actual use"
+            body="Foreground time is counted inside the session window until your limit is reached."
+          />
+          <StepCard
+            step={3}
+            title="Cooldown enforces breaks"
+            body="When you hit the limit, selected apps are shielded for your cooldown. A new session can start only after it ends."
+          />
+        </div>
+        <p className="mt-8 text-sm text-slate-300">
           Built with Apple&apos;s FamilyControls, DeviceActivity, and
-          ManagedSettings frameworks. No workarounds or private APIs.
+          ManagedSettings. No workarounds or private APIs.
         </p>
       </div>
     </section>
+  );
+}
+
+function StepCard({
+  step,
+  title,
+  body,
+}: {
+  step: number;
+  title: string;
+  body: string;
+}) {
+  return (
+    <div className="rounded-xl bg-white/5 ring-1 ring-white/10 p-5">
+      <div className="flex items-center gap-3">
+        <div className="relative inline-flex items-center justify-center h-8 w-8 rounded-full bg-white/10 ring-1 ring-white/20">
+          <span className="text-sm font-semibold text-white/90">{step}</span>
+          <span className="absolute -inset-px rounded-full bg-gradient-to-tr from-sky-400/10 to-indigo-400/10 pointer-events-none" />
+        </div>
+        <div className="flex items-center gap-2 text-slate-100">
+          <h3 className="text-base font-semibold">{title}</h3>
+        </div>
+      </div>
+      <p className="mt-3 text-sm/6 text-slate-300">{body}</p>
+    </div>
   );
 }
 
