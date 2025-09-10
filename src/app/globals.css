@@ -1,26 +1,55 @@
 @import "tailwindcss";
 
+/* Light-only theme variables */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --brand: #0f172a; /* slate-900 */
+  --brand-accent: #2563eb; /* blue-600 */
+  --ink: #0f172a;
+  --ink-muted: #334155;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-brand: var(--brand);
+  --color-brand-accent: var(--brand-accent);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Signature surface with subtle grid + radial glow */
+.bg-surface {
+  background:
+    radial-gradient(1200px 600px at 70% -20%, rgba(37, 99, 235, 0.18), transparent 60%),
+    radial-gradient(800px 400px at -10% 0%, rgba(14, 165, 233, 0.12), transparent 60%),
+    linear-gradient(180deg, #f8fafc 0%, #ffffff 40%);
+  position: relative;
 }
 
+.bg-surface::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(2,6,23,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(2,6,23,0.05) 1px, transparent 1px);
+  background-size: 24px 24px, 24px 24px;
+  mask-image: radial-gradient(1000px 600px at 50% 20%, black, transparent 70%);
+  pointer-events: none;
+}
+
+.shadow-elevated {
+  box-shadow:
+    0 1px 2px rgba(2, 6, 23, 0.04),
+    0 10px 25px rgba(2, 6, 23, 0.08);
+}
+
+/* Smooth anchor scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Keep body clean; rely on Tailwind vars for fonts */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
 }
