@@ -12,7 +12,9 @@ export default function PrivacyPage() {
         <Link href="/" className="text-sm text-slate-600 hover:text-slate-900">
           ← Back to home
         </Link>
-        <h1 className="mt-4 text-3xl font-bold text-slate-900">Privacy Policy</h1>
+        <h1 className="mt-4 text-3xl font-bold text-slate-900">
+          Privacy Policy
+        </h1>
         <p className="mt-2 text-slate-600 text-sm">
           Last updated: {new Date().toLocaleDateString()}
         </p>
@@ -20,17 +22,17 @@ export default function PrivacyPage() {
         <section className="mt-8 space-y-6 text-slate-700 leading-relaxed">
           <p>
             höruf is designed for digital wellness and privacy. It uses
-            Apple’s Screen Time frameworks (FamilyControls, DeviceActivity and
-            ManagedSettings) to run session-based limits and cooldowns entirely
-            on your device.
+            Apple&apos;s Screen Time frameworks (FamilyControls, DeviceActivity
+            and ManagedSettings) to run session-based limits and cooldowns
+            entirely on your device.
           </p>
 
           <div>
             <h2 className="font-semibold text-slate-900">What we collect</h2>
             <p className="mt-2">
-              höruf does not create accounts and does not collect personal
-              data for tracking or analytics. The app stores the following on
-              your device:
+              höruf does not create accounts and does not collect personal data
+              for tracking or analytics. The app stores the following on your
+              device:
             </p>
             <ul className="mt-2 list-disc pl-5 space-y-1">
               <li>Management settings (session limit, cooldowns)</li>
@@ -46,9 +48,11 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-semibold text-slate-900">On-device processing</h2>
+            <h2 className="font-semibold text-slate-900">
+              On-device processing
+            </h2>
             <p className="mt-2">
-              App activity monitoring and shielding are provided by Apple’s
+              App activity monitoring and shielding are provided by Apple&apos;s
               Screen Time APIs. höruf does not transmit your app usage or
               selections to any server.
             </p>
@@ -57,18 +61,20 @@ export default function PrivacyPage() {
           <div>
             <h2 className="font-semibold text-slate-900">Notifications</h2>
             <p className="mt-2">
-              höruf may send optional local notifications (e.g., a
-              one-minute remaining reminder). You can enable or disable these in
-              the app settings or iOS Settings.
+              höruf may send optional local notifications (e.g., a one-minute
+              remaining reminder). You can enable or disable these in the app
+              settings or iOS Settings.
             </p>
           </div>
 
           <div>
-            <h2 className="font-semibold text-slate-900">Third‑party service: WishKit</h2>
+            <h2 className="font-semibold text-slate-900">
+              Third-party service: WishKit
+            </h2>
             <p className="mt-2">
-              höruf includes an in‑app feedback board powered by WishKit.
-              If you choose to submit feedback or a feature request, the content
-              you submit (and only what you submit) is sent to WishKit so we can
+              höruf includes an in-app feedback board powered by WishKit. If you
+              choose to submit feedback or a feature request, the content you
+              submit (and only what you submit) is sent to WishKit so we can
               view and manage it. höruf does not send any usage analytics to
               WishKit, and we do not provide personal identifiers. If you
               include contact details in your feedback, that information will be
@@ -77,7 +83,9 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-semibold text-slate-900">Advertising & analytics</h2>
+            <h2 className="font-semibold text-slate-900">
+              Advertising & analytics
+            </h2>
             <p className="mt-2">höruf contains no ads and no analytics SDKs.</p>
           </div>
 
@@ -93,9 +101,9 @@ export default function PrivacyPage() {
           <div>
             <h2 className="font-semibold text-slate-900">Contact</h2>
             <p className="mt-2">
-              For privacy questions or requests, open höruf and go to
-              Settings → Feedback to contact us. You can also reach us via the
-              App Store listing’s support link.
+              For privacy questions or requests, open höruf and go to Settings →
+              Feedback to contact us. You can also reach us via the App Store
+              listing&apos;s support link.
             </p>
           </div>
 

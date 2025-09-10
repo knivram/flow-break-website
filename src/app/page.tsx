@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import type { ReactNode } from "react";
 import { Icon } from "@/components/Icon";
 
@@ -24,7 +25,13 @@ function SiteHeader() {
     <header className="sticky top-0 z-10 bg-white/70 backdrop-blur border-b border-slate-200/60">
       <div className="mx-auto max-w-6xl px-6 py-4 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
-          <img src="/favicon.png" alt="höruf" className="h-12 w-12 rounded" />
+          <Image
+            src="/favicon.png"
+            alt="höruf"
+            className="h-12 w-12 rounded"
+            width={48}
+            height={48}
+          />
           <span className="font-semibold text-slate-900 text-lg">höruf</span>
         </Link>
         <nav className="hidden md:flex items-center gap-6 text-sm text-slate-600">
@@ -58,15 +65,17 @@ function Hero() {
           </h1>
           <p className="mt-4 text-lg text-slate-600">
             höruf gives you session-based limits with smart cooldowns powered by
-            Apple’s Screen Time APIs. Start a session when you first open an
-            app, get gentle reminders, then enjoy a break.
+            Apple&apos;s Screen Time APIs. Start a session when you first open
+            an app, get gentle reminders, then enjoy a break.
           </p>
           <div className="mt-8 flex gap-3">
             <a href={APP_STORE_URL} aria-label="Download on the App Store">
-              <img
+              <Image
                 src="/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg"
                 alt="Download on the App Store"
                 className="h-12 w-auto"
+                height={24}
+                width={200}
               />
             </a>
             <Link
@@ -104,7 +113,7 @@ function Features() {
         />
         <FeatureCard
           title="On-device & private"
-          body="Uses Apple’s FamilyControls, DeviceActivity and ManagedSettings. No accounts, no analytics, no ads—your settings stay on your device."
+          body="Uses Apple's FamilyControls, DeviceActivity and ManagedSettings. No accounts, no analytics, no ads—your settings stay on your device."
           icon={<Icon name="shield" className="h-6 w-6 text-slate-900" />}
         />
         <FeatureCard
@@ -176,8 +185,8 @@ function HowItWorks() {
           </li>
         </ol>
         <p className="mt-6 text-sm text-slate-300">
-          Built with Apple’s FamilyControls, DeviceActivity, and ManagedSettings
-          frameworks. No workarounds or private APIs.
+          Built with Apple&apos;s FamilyControls, DeviceActivity, and
+          ManagedSettings frameworks. No workarounds or private APIs.
         </p>
       </div>
     </section>
@@ -217,7 +226,7 @@ function DevicePreview() {
             </div>
             <div className="mt-3 rounded-xl border border-slate-200 bg-white p-4">
               <div className="flex items-center gap-2 text-sm text-slate-600">
-                <Icon name="bell" className="h-4 w-4" /> 1‑minute reminder
+                <Icon name="bell" className="h-4 w-4" /> 1-minute reminder
               </div>
               <p className="mt-2 text-xs text-slate-500">
                 Sends a local notification before shielding starts.
@@ -242,10 +251,12 @@ function CTA() {
         </p>
         <div className="mt-6">
           <a href={APP_STORE_URL} aria-label="Download on the App Store">
-            <img
+            <Image
               src="/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg"
               alt="Download on the App Store"
               className="h-12 w-auto mx-auto"
+              height={24}
+              width={200}
             />
           </a>
         </div>
