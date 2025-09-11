@@ -28,11 +28,11 @@ function SiteHeader() {
           <Image
             src="/favicon.png"
             alt="höruf"
-            className="h-12 w-12 rounded"
+            className="h-12 w-12 rounded-lg shadow-sm"
             width={48}
             height={48}
           />
-          <span className="font-semibold text-slate-900 text-lg">höruf</span>
+          <span className="font-semibold text-slate-900 text-xl">höruf</span>
         </Link>
         <nav className="hidden md:flex items-center gap-6 text-sm text-slate-600">
           <a href="#features" className="hover:text-slate-900">
@@ -61,7 +61,9 @@ function Hero() {
             for iPhone
           </p>
           <h1 className="mt-4 text-5xl md:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.05]">
-            Stay in flow. Then take a break.
+            Short sessions,
+            <br />
+            real breaks.
           </h1>
           <p className="mt-4 text-lg text-slate-600">
             höruf gives you session-based limits with smart cooldowns powered by
