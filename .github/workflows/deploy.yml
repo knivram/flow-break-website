@@ -14,6 +14,7 @@ concurrency:
 
 jobs:
   build:
+    environment: build-production
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,6 +24,9 @@ jobs:
       - uses: actions/configure-pages@v5
       - run: bun install --frozen-lockfile
       - run: bun run build
+        env:
+          NEXT_PUBLIC_POSTHOG_KEY: ${{ secrets.NEXT_PUBLIC_POSTHOG_KEY }}
+          NEXT_PUBLIC_POSTHOG_HOST: ${{ vars.NEXT_PUBLIC_POSTHOG_HOST }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./out
