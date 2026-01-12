@@ -6,10 +6,10 @@ type IconName =
   | "shield"
   | "target"
   | "bell"
-  | "persistence"
   | "apps"
   | "device"
-  | "zap";
+  | "zap"
+  | "lock";
 
 export function Icon({
   name,
@@ -58,14 +58,12 @@ export function Icon({
     case "bell":
       return (
         <svg {...props}>
-          <path d="M15 17H9a4 4 0 0 1-4-4V9a7 7 0 1 1 14 0v4a4 4 0 0 1-4 4Z" />
-          <path d="M10 20a2 2 0 0 0 4 0" strokeLinecap="round" />
-        </svg>
-      );
-    case "persistence":
-      return (
-        <svg {...props}>
-          <path d="M4 7h16M4 12h10M4 17h16" strokeLinecap="round" />
+          <path
+            d="M12 3a6 6 0 0 0-6 6c0 3.5-1.5 5.5-2.5 7a1 1 0 0 0 .8 1.5h15.4a1 1 0 0 0 .8-1.5c-1-1.5-2.5-3.5-2.5-7a6 6 0 0 0-6-6Z"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <path d="M9.5 17.5a2.5 2.5 0 0 0 5 0" strokeLinecap="round" />
         </svg>
       );
     case "apps":
@@ -88,6 +86,13 @@ export function Icon({
       return (
         <svg {...props}>
           <path d="M13 2L4 14h6l-1 8 9-12h-6l1-8Z" />
+        </svg>
+      );
+    case "lock":
+      return (
+        <svg {...props}>
+          <rect x="5" y="11" width="14" height="10" rx="2" />
+          <path d="M8 11V7a4 4 0 0 1 8 0v4" />
         </svg>
       );
     default:

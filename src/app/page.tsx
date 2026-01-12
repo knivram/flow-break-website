@@ -129,9 +129,9 @@ function Features() {
           icon={<Icon name="bell" className="h-6 w-6 text-slate-900" />}
         />
         <FeatureCard
-          title="Resilient by design"
-          body="Session and cooldown state persists across relaunches and device reboots."
-          icon={<Icon name="persistence" className="h-6 w-6 text-slate-900" />}
+          title="Passcode protection"
+          body="Protect your settings with a passcode to prevent easy disabling of limits when you need them most."
+          icon={<Icon name="lock" className="h-6 w-6 text-slate-900" />}
         />
       </div>
     </section>
