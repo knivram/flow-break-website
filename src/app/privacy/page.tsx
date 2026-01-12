@@ -84,9 +84,30 @@ export default function PrivacyPage() {
 
           <div>
             <h2 className="font-semibold text-slate-900">
-              Advertising & analytics
+              Third-party service: PostHog
             </h2>
-            <p className="mt-2">höruf contains no ads and no analytics SDKs.</p>
+            <p className="mt-2">
+              höruf uses PostHog for product analytics to help us understand how
+              the app is used and improve the user experience. PostHog collects
+              anonymous usage data such as feature interactions and session
+              information. No personal identifiers or app usage details from
+              Screen Time are sent to PostHog. You can learn more about
+              PostHog&apos;s privacy practices at{" "}
+              <a
+                href="https://posthog.com/privacy"
+                className="text-blue-600 hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                posthog.com/privacy
+              </a>
+              .
+            </p>
+          </div>
+
+          <div>
+            <h2 className="font-semibold text-slate-900">Advertising</h2>
+            <p className="mt-2">höruf contains no ads.</p>
           </div>
 
           <div>
