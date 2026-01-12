@@ -95,12 +95,12 @@ export default function PrivacyPage() {
               PostHog. You can learn more about PostHog&apos;s privacy practices
               at{" "}
               <a
-                href="https://posthog.com/privacy"
+                href="https://posthog.com/docs/privacy"
                 className="text-blue-600 hover:underline"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                posthog.com/privacy
+                posthog.com/docs/privacy
               </a>
               .
             </p>
